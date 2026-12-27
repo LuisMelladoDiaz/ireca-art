@@ -18,15 +18,19 @@ type Props = {
   style?: CSSProperties;
   offsetX?: number;
   offsetY?: number;
-  /** Técnica y medidas — si se indican, se muestran junto al título en el modo zoom */
+  /** Año, técnica y medidas — si se indican, se muestran junto al título en el modo zoom.
+   *  Si no se pasa ninguno, se toman de la pieza de exhibitionPieces.ts a la que pertenece la foto. */
+  year?: number;
   medium?: string;
   dimensions?: string;
 };
 
-export default function ArtworkImage({ src, alt, width, height, fill, className, sizes, quality, priority, style, offsetX, offsetY, medium, dimensions }: Props) {
+export default function ArtworkImage({ src, alt, width, height, fill, className, sizes, quality, priority, style, offsetX, offsetY, year, medium, dimensions }: Props) {
   const { open } = useLightbox();
-  // Si no se pasan técnica/medidas, se buscan en el catálogo de la exposición por la ruta.
-  const details = medium === undefined && dimensions === undefined ? getPieceDetailsBySrc(src) : { medium, dimensions };
+  const details =
+    year === undefined && medium === undefined && dimensions === undefined
+      ? getPieceDetailsBySrc(src)
+      : { year, medium, dimensions };
   const objectPosition = offsetX !== undefined || offsetY !== undefined ? `${offsetX ?? 50}% ${offsetY ?? 50}%` : undefined;
 
   return (

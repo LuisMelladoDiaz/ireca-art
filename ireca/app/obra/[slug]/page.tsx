@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { EXHIBITION_PIECES, getPiece } from "@/data/exhibitionPieces";
+import { DEFAULT_YEAR, EXHIBITION_PIECES, getPiece } from "@/data/exhibitionPieces";
 import { getArtworkDescription, getSectionTitle } from "@/data/artworks";
 import ArtworkImage from "@/components/ArtworkImage";
 import FitOneLineTitle from "@/components/FitOneLineTitle";
@@ -67,6 +67,7 @@ export default async function ObraPage({
                 sizes="(max-width: 768px) 100vw, 60vw"
                 className="w-auto h-auto max-w-full max-h-[50vh] md:max-h-[80vh] object-contain"
                 priority
+                year={piece.year ?? DEFAULT_YEAR}
                 medium={piece.medium}
                 dimensions={piece.dimensions}
               />
@@ -95,6 +96,7 @@ export default async function ObraPage({
                     fill
                     className="object-cover"
                     sizes="(max-width: 768px) 50vw, 30vw"
+                    year={piece.year ?? DEFAULT_YEAR}
                     medium={piece.medium}
                     dimensions={piece.dimensions}
                   />
@@ -119,26 +121,22 @@ export default async function ObraPage({
           >
             {piece.title}
           </FitOneLineTitle>
-          {(piece.year || piece.medium) && (
-            <div className="flex flex-col gap-1">
-              {piece.year && (
-                <p
-                  className="text-[#001D2F]/50 tracking-[0.08em] text-xs uppercase"
-                  style={{ fontFamily: "var(--font-barlow)", fontWeight: 500 }}
-                >
-                  {piece.year}
-                </p>
-              )}
-              {piece.medium && (
-                <p
-                  className="text-[#001D2F]/50 tracking-[0.08em] text-xs uppercase"
-                  style={{ fontFamily: "var(--font-barlow)", fontWeight: 500 }}
-                >
-                  {piece.medium}
-                </p>
-              )}
-            </div>
-          )}
+          <div className="flex flex-col gap-1">
+            <p
+              className="text-[#001D2F]/50 tracking-[0.08em] text-xs uppercase"
+              style={{ fontFamily: "var(--font-barlow)", fontWeight: 500 }}
+            >
+              {piece.year ?? DEFAULT_YEAR}
+            </p>
+            {piece.medium && (
+              <p
+                className="text-[#001D2F]/50 tracking-[0.08em] text-xs uppercase"
+                style={{ fontFamily: "var(--font-barlow)", fontWeight: 500 }}
+              >
+                {piece.medium}
+              </p>
+            )}
+          </div>
           {description && (
             <p
               className="leading-[1.8] text-black text-justify whitespace-pre-line"

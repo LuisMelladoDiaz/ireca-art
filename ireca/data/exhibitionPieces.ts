@@ -12,6 +12,9 @@ import { getArtwork, type ArtworkSection } from "./artworks";
 
 export type PieceImage = { src: string; alt: string; width: number; height: number };
 
+/** Año que se muestra cuando una obra no tiene `year` propio (o la foto no pertenece a ninguna pieza). */
+export const DEFAULT_YEAR = 2026;
+
 export type ExhibitionPiece = {
   slug: string;
   title: string;
@@ -220,13 +223,13 @@ export function getPiece(slug: string): ExhibitionPiece | undefined {
   return EXHIBITION_PIECES.find((p) => p.slug === slug);
 }
 
-// Ficha técnica (técnica y medidas) por ruta de imagen, para que cualquier foto de una
+// Ficha técnica (año, técnica y medidas) por ruta de imagen, para que cualquier foto de una
 // galería muestre en el modo zoom los datos de la pieza a la que pertenece.
 const PIECE_BY_SRC = new Map(
   EXHIBITION_PIECES.flatMap((piece) => piece.images.map((img) => [img.src, piece] as const)),
 );
 
-export function getPieceDetailsBySrc(src: string): { medium?: string; dimensions?: string } {
+export function getPieceDetailsBySrc(src: string): { year: number; medium?: string; dimensions?: string } {
   const piece = PIECE_BY_SRC.get(src);
-  return { medium: piece?.medium, dimensions: piece?.dimensions };
+  return { year: piece?.year ?? DEFAULT_YEAR, medium: piece?.medium, dimensions: piece?.dimensions };
 }

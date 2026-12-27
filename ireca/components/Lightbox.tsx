@@ -8,6 +8,7 @@ export type Artwork = {
   alt: string;
   width: number;
   height: number;
+  year?: number;
   medium?: string;
   dimensions?: string;
 };
@@ -78,14 +79,22 @@ export function LightboxProvider({ children }: { children: React.ReactNode }) {
               className="w-auto h-auto max-w-[95vw] md:max-w-[85vw] max-h-[75vh] md:max-h-[85vh] object-contain"
             />
 
-            {(artwork.medium || artwork.dimensions) && (
-              <div className="text-right shrink-0">
+            {(artwork.year || artwork.medium || artwork.dimensions) && (
+              <div className="text-left shrink-0">
                 <p
                   className="uppercase text-white"
                   style={{ fontFamily: "var(--font-lato)", fontWeight: 700, fontSize: "clamp(1rem, 1.3vw, 1.25rem)", letterSpacing: "0.04em" }}
                 >
                   {artwork.alt}
                 </p>
+                {artwork.year && (
+                  <p
+                    className="text-white/75"
+                    style={{ fontFamily: "var(--font-barlow)", fontSize: "clamp(0.9rem, 1vw, 1.05rem)" }}
+                  >
+                    {artwork.year}
+                  </p>
+                )}
                 {artwork.medium && (
                   <p
                     className="text-white/75"
