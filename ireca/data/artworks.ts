@@ -50,11 +50,11 @@ export const ARTWORKS: Artwork[] = [
   { slug: "reflejo", src: `${PICTORICO}/Paisaje/reflejo.jpg`, alt: "Reflejo", width: 1988, height: 1988, section: "paisaje" },
 
   // Paisaje — instantes
-  { slug: "instante-1", src: `${PICTORICO}/Paisaje/Instantes_1.png`, alt: "Instante I",   width: 500, height: 457, section: "paisaje" },
-  { slug: "instante-2", src: `${PICTORICO}/Paisaje/Instantes_2.png`, alt: "Instante II",  width: 500, height: 457, section: "paisaje" },
-  { slug: "instante-3", src: `${PICTORICO}/Paisaje/Instantes_3.png`, alt: "Instante III", width: 500, height: 457, section: "paisaje" },
-  { slug: "instante-4", src: `${PICTORICO}/Paisaje/Instantes_4.png`, alt: "Instante IV",  width: 500, height: 457, section: "paisaje" },
-  { slug: "instante-5", src: `${PICTORICO}/Paisaje/Instantes_5.png`, alt: "Instante V",   width: 500, height: 457, section: "paisaje" },
+  //{ slug: "instante-1", src: `${PICTORICO}/Paisaje/Instantes_1.png`, alt: "Instante I",   width: 500, height: 457, section: "paisaje" },
+  //{ slug: "instante-2", src: `${PICTORICO}/Paisaje/Instantes_2.png`, alt: "Instante II",  width: 500, height: 457, section: "paisaje" },
+  //{ slug: "instante-3", src: `${PICTORICO}/Paisaje/Instantes_3.png`, alt: "Instante III", width: 500, height: 457, section: "paisaje" },
+  //{ slug: "instante-4", src: `${PICTORICO}/Paisaje/Instantes_4.png`, alt: "Instante IV",  width: 500, height: 457, section: "paisaje" },
+  //{ slug: "instante-5", src: `${PICTORICO}/Paisaje/Instantes_5.png`, alt: "Instante V",   width: 500, height: 457, section: "paisaje" },
 
   // Mención especial
   { slug: "camaleon-chipionero", src: `${PICTORICO}/Mención especial/Camaleon_chipionero.JPG`, alt: "Camaleón chipionero",             width: 700, height: 1050, section: "mencionEspecial" },
