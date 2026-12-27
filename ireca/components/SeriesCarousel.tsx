@@ -12,32 +12,41 @@ interface CarouselImage {
 
 interface SeriesCarouselProps {
   images: CarouselImage[];
-  /** Fijo. Si se omite, se recalcula solo según el ancho de pantalla (1 en móvil, hasta 5 en pantallas muy anchas). */
-  perPage?: number;
-  /** Si se indica, avanza una foto sola cada X ms (bucle) */
+  /** Solo en móvil: si se indica, avanza una foto sola cada X ms (bucle) */
   autoAdvanceMs?: number;
 }
 
-function responsivePerPage(width: number) {
-  if (width >= 1536) return 5;
-  if (width >= 1280) return 4;
-  if (width >= 1024) return 3;
-  if (width >= 640) return 2;
-  return 1;
+/**
+ * En móvil (< sm): carrusel de una foto con flechas, swipe e indicadores.
+ * Desde sm en adelante: galería en cuadrícula que ocupa todo el ancho disponible.
+ */
+export default function SeriesCarousel({ images, autoAdvanceMs }: SeriesCarouselProps) {
+  return (
+    <>
+      <div className="sm:hidden">
+        <MobileCarousel images={images} autoAdvanceMs={autoAdvanceMs} />
+      </div>
+      <div className="hidden sm:grid w-full gap-3 grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        {images.map(({ src, alt, width, height }) => (
+          <div key={src} className="relative aspect-square">
+            <ArtworkImage
+              src={src}
+              alt={alt}
+              width={width}
+              height={height}
+              fill
+              className="object-cover"
+              sizes="(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, 50vw"
+            />
+          </div>
+        ))}
+      </div>
+    </>
+  );
 }
 
-export default function SeriesCarousel({ images, perPage: perPageProp, autoAdvanceMs }: SeriesCarouselProps) {
-  const [autoPerPage, setAutoPerPage] = useState(1);
-
-  useEffect(() => {
-    if (perPageProp !== undefined) return;
-    const update = () => setAutoPerPage(responsivePerPage(window.innerWidth));
-    update();
-    window.addEventListener("resize", update);
-    return () => window.removeEventListener("resize", update);
-  }, [perPageProp]);
-
-  const perPage = Math.min(perPageProp ?? autoPerPage, images.length) || 1;
+function MobileCarousel({ images, autoAdvanceMs }: SeriesCarouselProps) {
+  const perPage = 1;
   const canSlide = images.length > perPage;
 
   // Ventana deslizante en bucle (efecto cinta): siempre se ven exactamente `perPage` fotos,

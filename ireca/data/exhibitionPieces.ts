@@ -117,7 +117,8 @@ export const EXHIBITION_PIECES: ExhibitionPiece[] = [
     dimensions: "130 x 97 cm",
     description:
       "Este «pequeño» homenaje a mis amigas retrata el día en que María, una de mis mejores amigas apasionada de los atardeceres y las olas, volvía después de meses al pueblo. Supimos que la mejor sorpresa que podíamos hacer era llevarla a ver el amanecer. A pesar de la incompatibilidad de nuestros horarios todas asistimos a despertar a las gaviotas de la orilla.",
-    images: imagesFrom(["las-ninas"]),
+    // Foto oculta de momento (comentada en artworks.ts); la ficha sigue viva para el QR.
+    images: [], // imagesFrom(["las-ninas"]),
     section: "arraigo",
   },
   {
