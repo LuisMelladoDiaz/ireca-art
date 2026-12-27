@@ -27,12 +27,18 @@ export type ExhibitionPiece = {
   section: ArtworkSection;
 };
 
+// Si una obra está oculta (comentada en artworks.ts) o el slug no existe, su foto simplemente
+// no se muestra: la ficha sigue funcionando (el QR impreso no se rompe) y el build no falla.
+// Se avisa por consola por si en realidad es una errata en el slug.
 function imagesFrom(slugs: string[]): PieceImage[] {
-  return slugs.map((slug) => {
+  return slugs.flatMap((slug) => {
     const artwork = getArtwork(slug);
-    if (!artwork) throw new Error(`exhibitionPieces: no existe la obra con slug "${slug}" en artworks.ts`);
+    if (!artwork) {
+      console.warn(`exhibitionPieces: la obra "${slug}" no está en artworks.ts (¿oculta?); se omite su foto.`);
+      return [];
+    }
     const { src, alt, width, height } = artwork;
-    return { src, alt, width, height };
+    return [{ src, alt, width, height }];
   });
 }
 
@@ -120,8 +126,7 @@ export const EXHIBITION_PIECES: ExhibitionPiece[] = [
     dimensions: "130 x 97 cm",
     description:
       "Este «pequeño» homenaje a mis amigas retrata el día en que María, una de mis mejores amigas apasionada de los atardeceres y las olas, volvía después de meses al pueblo. Supimos que la mejor sorpresa que podíamos hacer era llevarla a ver el amanecer. A pesar de la incompatibilidad de nuestros horarios todas asistimos a despertar a las gaviotas de la orilla.",
-    // Foto oculta de momento (comentada en artworks.ts); la ficha sigue viva para el QR.
-    images: [], // imagesFrom(["las-ninas"]),
+    images: imagesFrom(["las-ninas"]),
     section: "arraigo",
   },
   {
