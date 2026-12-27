@@ -8,7 +8,7 @@ const links = [
   { label: "Sobre mí",          href: "/#sobre-mi" },
   { label: "Statement",         href: "/statement" },
   { label: "Archivo Pictórico", href: "/archivo-pictorico" },
-  { label: "Archivo de Tinta",  href: "/archivo-tinta" },
+  //{ label: "Archivo de Tinta",  href: "/archivo-tinta" },
   { label: "Contacto",          href: "/#contacto" },
 ];
 
