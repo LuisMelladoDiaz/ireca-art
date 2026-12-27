@@ -5,7 +5,7 @@ import { getArtwork, type ArtworkSection } from "@/data/artworks";
 const { intro } = content.obras.archivoEmocional;
 
 const navTiles: { section: ArtworkSection; label: string; cover: ReturnType<typeof getArtwork> }[] = [
-  { section: "arraigo", label: "Serie Arraigo", cover: getArtwork("arraigo") },
+  { section: "arraigo", label: "Arraigo", cover: getArtwork("arraigo") },
   { section: "caracolas", label: "Caracolas", cover: getArtwork("relicarios-2") },
   { section: "paisaje", label: "Paisajes", cover: getArtwork("aire") },
   { section: "mencionEspecial", label: "Menciones especiales", cover: getArtwork("hogar") },
