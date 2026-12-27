@@ -22,7 +22,6 @@ export const ARTWORKS: Artwork[] = [
   { slug: "aquellos-dias-de-verano", src: `${PICTORICO}/Arraigo/Aquellos-dias.jpg`,     alt: "Aquellos días de verano", width: 2847, height: 3872, section: "arraigo" },
   { slug: "chipiona-y-sevilla",      src: `${PICTORICO}/Arraigo/Chipiona-sevilla.jpg`,  alt: "Chipiona y Sevilla",      width: 2617, height: 3949, section: "arraigo" },
   { slug: "chiquitita",              src: `${PICTORICO}/Arraigo/Chiquitita.jpg`,        alt: "Chiquitita",              width: 3435, height: 2793, section: "arraigo" },
-  { slug: "conchitas",               src: `${PICTORICO}/Arraigo/Conchitas.jpg`,         alt: "Conchitas",               width: 3124, height: 2461, section: "arraigo" },
   //{ slug: "las-ninas",               src: `${PICTORICO}/Arraigo/Ninas.jpg`,             alt: "Las niñas",               width: 2796, height: 3820, section: "arraigo" },
   { slug: "verano-del-24",           src: `${PICTORICO}/Arraigo/Verano-24.jpg`,         alt: "Verano del 24",           width: 2715, height: 3613, section: "arraigo" },
 
@@ -51,12 +50,12 @@ export const ARTWORKS: Artwork[] = [
   // Mención especial
   { slug: "camaleon-chipionero", src: `${PICTORICO}/Mención especial/Camaleon_chipionero.JPG`, alt: "Camaleón chipionero",             width: 700, height: 1050, section: "mencionEspecial" },
   //{ slug: "expo-camaleon-1",     src: `${PICTORICO}/Mención especial/expo_camaleon.jpg`,        alt: "Exposición — Camaleón chipionero", width: 700, height: 1556, section: "mencionEspecial" },
-  { slug: "expo-camaleon-2",     src: `${PICTORICO}/Mención especial/expo_camaleon(1).jpg`,     alt: "Exposición — Camaleón chipionero", width: 700, height: 278,  section: "mencionEspecial" },
+  //{ slug: "expo-camaleon-2",     src: `${PICTORICO}/Mención especial/expo_camaleon(1).jpg`,     alt: "Exposición — Camaleón chipionero", width: 700, height: 278,  section: "mencionEspecial" },
   //{ slug: "expo-camaleon-3",     src: `${PICTORICO}/Mención especial/expo_camaleon (1).jpg`,    alt: "Exposición — Camaleón chipionero", width: 700, height: 900,  section: "mencionEspecial" },
   { slug: "dama-de-los-mares",   src: `${PICTORICO}/Mención especial/Dama_de_los_mares.JPG`,    alt: "Dama de los mares",               width: 700, height: 980,  section: "mencionEspecial" },
-  { slug: "expo-dama",           src: `${PICTORICO}/Mención especial/expo_dama.jpg`,             alt: "Exposición — Dama de los mares",   width: 700, height: 1245, section: "mencionEspecial" },
+  //{ slug: "expo-dama",           src: `${PICTORICO}/Mención especial/expo_dama.jpg`,             alt: "Exposición — Dama de los mares",   width: 700, height: 1245, section: "mencionEspecial" },
   { slug: "hogar",               src: `${PICTORICO}/Mención especial/Hogar.jpg`,                 alt: "Hogar",                           width: 700, height: 494,  section: "mencionEspecial" },
-  { slug: "expo-hogar-1",        src: `${PICTORICO}/Mención especial/expo_hogar.JPEG`,           alt: "Exposición — Hogar",              width: 700, height: 933,  section: "mencionEspecial" },
+ // { slug: "expo-hogar-1",        src: `${PICTORICO}/Mención especial/expo_hogar.JPEG`,           alt: "Exposición — Hogar",              width: 700, height: 933,  section: "mencionEspecial" },
   //{ slug: "expo-hogar-2",        src: `${PICTORICO}/Mención especial/expo_hogar(1).JPEG`,        alt: "Exposición — Hogar",              width: 700, height: 1244, section: "mencionEspecial" },
 
   // Otros
