@@ -72,7 +72,6 @@ export function getArtworksBySection(section: ArtworkSection): Artwork[] {
   return ARTWORKS.filter((a) => a.section === section);
 }
 
-// Descripción genérica: por ahora se reutiliza el texto de la serie a la que pertenece la obra.
 export function getArtworkDescription(section: ArtworkSection): string | undefined {
   const sections = content.obras.archivoEmocional.sections as Record<string, { title: string; text?: string }>;
   return sections[section]?.text;
