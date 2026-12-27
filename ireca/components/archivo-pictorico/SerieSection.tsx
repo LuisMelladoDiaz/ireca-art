@@ -11,6 +11,7 @@ const ORDER: Partial<Record<ArtworkSection, string[]>> = {
   arraigo: [
     "arraigo", "quien", "aquellos-dias-de-verano",
     "chipiona-y-sevilla", "cimientos", "las-ninas", "verano-del-24", "agosto-o-abril", "chiquitita", "conchitas",
+    "espalda-de-piedra", "quemado",
   ],
   caracolas: [
     "donde-vivo-hay-caracolas-1", "donde-vivo-hay-caracolas-2",
@@ -20,6 +21,7 @@ const ORDER: Partial<Record<ArtworkSection, string[]>> = {
   paisaje: [
     "agua", "aire", "fuego", "tierra", "luna",
     "instante-1", "instante-2", "instante-3", "instante-4", "instante-5",
+    "faro", "naranja", "red", "reflejo",
   ],
   mencionEspecial: [
     "camaleon-chipionero", "expo-camaleon-1", "expo-camaleon-2", "expo-camaleon-3",

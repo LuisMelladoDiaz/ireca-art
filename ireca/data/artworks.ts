@@ -24,6 +24,9 @@ export const ARTWORKS: Artwork[] = [
   { slug: "chiquitita",              src: `${PICTORICO}/Arraigo/Chiquitita.jpg`,        alt: "Chiquitita",              width: 3435, height: 2793, section: "arraigo" },
   //{ slug: "las-ninas",               src: `${PICTORICO}/Arraigo/Ninas.jpg`,             alt: "Las niñas",               width: 2796, height: 3820, section: "arraigo" },
   { slug: "verano-del-24",           src: `${PICTORICO}/Arraigo/Verano-24.jpg`,         alt: "Verano del 24",           width: 2715, height: 3613, section: "arraigo" },
+  // Nuevas (27/12/2026) — títulos provisionales sacados del nombre del archivo
+  { slug: "espalda-de-piedra",       src: `${PICTORICO}/Arraigo/espalda_piedra.jpg`,    alt: "Espalda de piedra",       width: 2932, height: 2332, section: "arraigo" },
+  { slug: "quemado",                 src: `${PICTORICO}/Arraigo/quemado.jpg`,           alt: "Quemado",                 width: 2580, height: 2052, section: "arraigo" },
 
   // Caracolas
   { slug: "azul-marino",                src: `${PICTORICO}/Caracolas/Azul_marino.jpg`,               alt: "Azul marino",                width: 600, height: 600,  section: "caracolas" },
@@ -39,6 +42,12 @@ export const ARTWORKS: Artwork[] = [
   { slug: "fuego",  src: `${PICTORICO}/Paisaje/Fuego.jpg`,  alt: "Fuego",  width: 2374, height: 3231, section: "paisaje" },
   { slug: "tierra", src: `${PICTORICO}/Paisaje/Tierra.jpg`, alt: "Tierra", width: 2372, height: 3317, section: "paisaje" },
   { slug: "luna",   src: `${PICTORICO}/Paisaje/Luna.jpg`,   alt: "Luna",   width: 2675, height: 3917, section: "paisaje" },
+
+  // Paisaje — nuevas (27/12/2026) — títulos provisionales sacados del nombre del archivo
+  { slug: "faro",    src: `${PICTORICO}/Paisaje/faro.jpg`,    alt: "Faro",    width: 2339, height: 2339, section: "paisaje" },
+  { slug: "naranja", src: `${PICTORICO}/Paisaje/naranja.jpg`, alt: "Naranja", width: 2342, height: 2342, section: "paisaje" },
+  { slug: "red",     src: `${PICTORICO}/Paisaje/red.jpg`,     alt: "Red",     width: 2551, height: 2551, section: "paisaje" },
+  { slug: "reflejo", src: `${PICTORICO}/Paisaje/reflejo.jpg`, alt: "Reflejo", width: 1988, height: 1988, section: "paisaje" },
 
   // Paisaje — instantes
   { slug: "instante-1", src: `${PICTORICO}/Paisaje/Instantes_1.png`, alt: "Instante I",   width: 500, height: 457, section: "paisaje" },
