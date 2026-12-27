@@ -50,9 +50,9 @@ export const ARTWORKS: Artwork[] = [
 
   // Mención especial
   { slug: "camaleon-chipionero", src: `${PICTORICO}/Mención especial/Camaleon_chipionero.JPG`, alt: "Camaleón chipionero",             width: 700, height: 1050, section: "mencionEspecial" },
-  { slug: "expo-camaleon-1",     src: `${PICTORICO}/Mención especial/expo_camaleon.jpg`,        alt: "Exposición — Camaleón chipionero", width: 700, height: 1556, section: "mencionEspecial" },
+  //{ slug: "expo-camaleon-1",     src: `${PICTORICO}/Mención especial/expo_camaleon.jpg`,        alt: "Exposición — Camaleón chipionero", width: 700, height: 1556, section: "mencionEspecial" },
   { slug: "expo-camaleon-2",     src: `${PICTORICO}/Mención especial/expo_camaleon(1).jpg`,     alt: "Exposición — Camaleón chipionero", width: 700, height: 278,  section: "mencionEspecial" },
-  { slug: "expo-camaleon-3",     src: `${PICTORICO}/Mención especial/expo_camaleon (1).jpg`,    alt: "Exposición — Camaleón chipionero", width: 700, height: 900,  section: "mencionEspecial" },
+  //{ slug: "expo-camaleon-3",     src: `${PICTORICO}/Mención especial/expo_camaleon (1).jpg`,    alt: "Exposición — Camaleón chipionero", width: 700, height: 900,  section: "mencionEspecial" },
   { slug: "dama-de-los-mares",   src: `${PICTORICO}/Mención especial/Dama_de_los_mares.JPG`,    alt: "Dama de los mares",               width: 700, height: 980,  section: "mencionEspecial" },
   { slug: "expo-dama",           src: `${PICTORICO}/Mención especial/expo_dama.jpg`,             alt: "Exposición — Dama de los mares",   width: 700, height: 1245, section: "mencionEspecial" },
   { slug: "hogar",               src: `${PICTORICO}/Mención especial/Hogar.jpg`,                 alt: "Hogar",                           width: 700, height: 494,  section: "mencionEspecial" },
