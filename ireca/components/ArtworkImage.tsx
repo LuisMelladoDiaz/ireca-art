@@ -3,6 +3,7 @@
 import Image from "next/image";
 import type { CSSProperties } from "react";
 import { useLightbox } from "./Lightbox";
+import { getPieceDetailsBySrc } from "@/data/exhibitionPieces";
 
 type Props = {
   src: string;
@@ -24,12 +25,14 @@ type Props = {
 
 export default function ArtworkImage({ src, alt, width, height, fill, className, sizes, quality, priority, style, offsetX, offsetY, medium, dimensions }: Props) {
   const { open } = useLightbox();
+  // Si no se pasan técnica/medidas, se buscan en el catálogo de la exposición por la ruta.
+  const details = medium === undefined && dimensions === undefined ? getPieceDetailsBySrc(src) : { medium, dimensions };
   const objectPosition = offsetX !== undefined || offsetY !== undefined ? `${offsetX ?? 50}% ${offsetY ?? 50}%` : undefined;
 
   return (
     <button
       type="button"
-      onClick={() => open({ src, alt, width, height, medium, dimensions })}
+      onClick={() => open({ src, alt, width, height, ...details })}
       className="group relative block w-full h-full cursor-pointer overflow-hidden text-left"
       aria-label={`Ver «${alt}» en grande`}
     >

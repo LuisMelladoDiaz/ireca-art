@@ -219,3 +219,14 @@ export const EXHIBITION_PIECES: ExhibitionPiece[] = [
 export function getPiece(slug: string): ExhibitionPiece | undefined {
   return EXHIBITION_PIECES.find((p) => p.slug === slug);
 }
+
+// Ficha técnica (técnica y medidas) por ruta de imagen, para que cualquier foto de una
+// galería muestre en el modo zoom los datos de la pieza a la que pertenece.
+const PIECE_BY_SRC = new Map(
+  EXHIBITION_PIECES.flatMap((piece) => piece.images.map((img) => [img.src, piece] as const)),
+);
+
+export function getPieceDetailsBySrc(src: string): { medium?: string; dimensions?: string } {
+  const piece = PIECE_BY_SRC.get(src);
+  return { medium: piece?.medium, dimensions: piece?.dimensions };
+}

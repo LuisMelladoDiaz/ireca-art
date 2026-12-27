@@ -82,14 +82,14 @@ export function LightboxProvider({ children }: { children: React.ReactNode }) {
               <div className="text-right shrink-0">
                 <p
                   className="uppercase text-white"
-                  style={{ fontFamily: "var(--font-lato)", fontWeight: 700, fontSize: "0.85rem", letterSpacing: "0.04em" }}
+                  style={{ fontFamily: "var(--font-lato)", fontWeight: 700, fontSize: "clamp(1rem, 1.3vw, 1.25rem)", letterSpacing: "0.04em" }}
                 >
                   {artwork.alt}
                 </p>
                 {artwork.medium && (
                   <p
                     className="text-white/75"
-                    style={{ fontFamily: "var(--font-barlow)", fontSize: "0.75rem" }}
+                    style={{ fontFamily: "var(--font-barlow)", fontSize: "clamp(0.9rem, 1vw, 1.05rem)" }}
                   >
                     {artwork.medium}
                   </p>
@@ -97,7 +97,7 @@ export function LightboxProvider({ children }: { children: React.ReactNode }) {
                 {artwork.dimensions && (
                   <p
                     className="text-white/75"
-                    style={{ fontFamily: "var(--font-barlow)", fontSize: "0.75rem" }}
+                    style={{ fontFamily: "var(--font-barlow)", fontSize: "clamp(0.9rem, 1vw, 1.05rem)" }}
                   >
                     {artwork.dimensions}
                   </p>
