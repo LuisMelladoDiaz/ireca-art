@@ -57,7 +57,7 @@ export const ARTWORKS: Artwork[] = [
   { slug: "expo-dama",           src: `${PICTORICO}/Mención especial/expo_dama.jpg`,             alt: "Exposición — Dama de los mares",   width: 700, height: 1245, section: "mencionEspecial" },
   { slug: "hogar",               src: `${PICTORICO}/Mención especial/Hogar.jpg`,                 alt: "Hogar",                           width: 700, height: 494,  section: "mencionEspecial" },
   { slug: "expo-hogar-1",        src: `${PICTORICO}/Mención especial/expo_hogar.JPEG`,           alt: "Exposición — Hogar",              width: 700, height: 933,  section: "mencionEspecial" },
-  { slug: "expo-hogar-2",        src: `${PICTORICO}/Mención especial/expo_hogar(1).JPEG`,        alt: "Exposición — Hogar",              width: 700, height: 1244, section: "mencionEspecial" },
+  //{ slug: "expo-hogar-2",        src: `${PICTORICO}/Mención especial/expo_hogar(1).JPEG`,        alt: "Exposición — Hogar",              width: 700, height: 1244, section: "mencionEspecial" },
 
   // Otros
   { slug: "mi-persona-favorita", src: `${PICTORICO}/Otros-Mi_persona_favorita.jpg`, alt: "Mi persona favorita", width: 600, height: 777, section: "otros" },
