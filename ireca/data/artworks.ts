@@ -23,7 +23,7 @@ export const ARTWORKS: Artwork[] = [
   { slug: "chipiona-y-sevilla",      src: `${PICTORICO}/Arraigo/Chipiona-sevilla.jpg`,  alt: "Chipiona y Sevilla",      width: 2617, height: 3949, section: "arraigo" },
   { slug: "chiquitita",              src: `${PICTORICO}/Arraigo/Chiquitita.jpg`,        alt: "Chiquitita",              width: 3435, height: 2793, section: "arraigo" },
   { slug: "conchitas",               src: `${PICTORICO}/Arraigo/Conchitas.jpg`,         alt: "Conchitas",               width: 3124, height: 2461, section: "arraigo" },
-  { slug: "las-ninas",               src: `${PICTORICO}/Arraigo/Ninas.jpg`,             alt: "Las niñas",               width: 2796, height: 3820, section: "arraigo" },
+  //{ slug: "las-ninas",               src: `${PICTORICO}/Arraigo/Ninas.jpg`,             alt: "Las niñas",               width: 2796, height: 3820, section: "arraigo" },
   { slug: "verano-del-24",           src: `${PICTORICO}/Arraigo/Verano-24.jpg`,         alt: "Verano del 24",           width: 2715, height: 3613, section: "arraigo" },
 
   // Caracolas
